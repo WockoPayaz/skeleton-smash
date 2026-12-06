@@ -13,4 +13,7 @@ drawSkele(): draws the skeletons duh
 drawTomb(): draws gravestones.
 startLevel(): Resets score, timer and skeleton spawning for each level.
 skeleUp(): Animates skeletons rising from behind tombs
-mousePressed(): Handles player clicks, skeleton detection, scoring, level, progression and game restarts</p>
+mousePressed(): Handles player clicks, skeleton detection, scoring, level, progression and game restarts
+Audio plays from files when u click on a skeleton/pass a level/fail a level.</p>
+
+
